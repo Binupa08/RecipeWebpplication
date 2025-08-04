@@ -1,0 +1,320 @@
+/* General Styles */
+body {
+  font-family: "Segoe UI", sans-serif;
+  margin: 0;
+  background: url("Images/bg.jpg") no-repeat center center fixed;
+  background-size: cover;
+  color: #333;
+}
+
+/* Header */
+header {
+  background-color: rgba(255, 99, 71, 0.9);
+  color: white;
+  padding: 1rem 2rem;
+  text-align: center;
+  box-shadow: 0 4px 8px rgba(0,0,0,0.3);
+  border-bottom: 2px solid #fff;
+}
+
+header h1 {
+  margin: 0;
+  font-size: 2rem;
+}
+
+/* Navigation */
+nav {
+  margin-top: 10px;
+}
+
+nav a, nav button {
+  background: transparent;
+  color: white;
+  margin: 0 10px;
+  text-decoration: none;
+  font-weight: bold;
+  padding: 8px 16px;
+  border: 2px solid white;
+  border-radius: 20px;
+  transition: all 0.3s ease;
+}
+
+nav a:hover, nav button:hover {
+  background-color: white;
+  color: #ff6347;
+}
+
+/* Cards & Containers */
+.recipe-container {
+  display: flex;
+  gap: 20px;
+  padding: 20px;
+  flex-wrap: wrap;
+  justify-content: center;
+}
+
+.card {
+  background: white;
+  border-radius: 15px;
+  box-shadow: 0 6px 15px rgba(0,0,0,0.2);
+  padding: 20px;
+  margin: 20px;
+  transition: transform 0.3s ease;
+}
+
+.card:hover {
+  transform: scale(1.02);
+}
+
+/* Recipe Cards */
+.recipe-card {
+  width: 280px;
+  text-align: left;
+}
+
+.recipe-card img {
+  width: 100%;
+  height: 160px;
+  object-fit: cover;
+  border-radius: 10px;
+  margin-bottom: 10px;
+}
+
+/* Forms */
+.form-container {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  padding: 60px 20px;
+}
+
+.modern-form {
+  width: 100%;
+  max-width: 500px;
+}
+
+.modern-form label {
+  font-weight: bold;
+  display: block;
+  margin-bottom: 5px;
+  margin-top: 15px;
+}
+
+.modern-form input,
+.modern-form textarea {
+  width: 100%;
+  padding: 12px;
+  margin-top: 5px;
+  border: 1px solid #ccc;
+  border-radius: 8px;
+  font-size: 1rem;
+  box-sizing: border-box;
+  resize: vertical;
+}
+
+.modern-form button {
+  width: 100%;
+  margin-top: 20px;
+  padding: 12px;
+  font-size: 1rem;
+  border: none;
+  border-radius: 8px;
+  background-color: #ff6347;
+  color: white;
+  cursor: pointer;
+  transition: background 0.3s ease;
+}
+
+.modern-form button:hover {
+  background-color: #e5533d;
+}
+
+/* Recipe Details */
+.recipe-details {
+  max-width: 800px; /* Added max-width for better content control */
+  margin: 40px auto; /* Centered with margin */
+  background: rgba(255, 255, 255, 0.95); /* Consistent background with transparency */
+  padding: 30px 25px; /* Added padding */
+  border-radius: 15px; /* Rounded corners */
+  box-shadow: 0 8px 25px rgba(0, 0, 0, 0.15); /* Soft shadow */
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif; /* Consistent font */
+}
+
+.recipe-details img {
+  width: 100%;
+  max-height: 300px;
+  object-fit: cover;
+  border-radius: 10px;
+  margin: 20px 0;
+}
+
+/* Admin buttons for recipe details */
+.admin-btn {
+  display: none; /* Hidden by default, shown by JS for admin */
+  margin-left: 10px;
+}
+
+.admin-btn.delete-btn {
+  background-color: #dc3545; /* Red color for delete button */
+}
+
+.admin-btn.delete-btn:hover {
+  background-color: #c82333;
+}
+
+
+/* Animations */
+.animate {
+  animation: fadeIn 0.6s ease-in-out;
+}
+
+@keyframes fadeIn {
+  0% { opacity: 0; transform: translateY(10px); }
+  100% { opacity: 1; transform: translateY(0); }
+}
+
+/* Responsive */
+@media (max-width: 600px) {
+  .recipe-container {
+    flex-direction: column;
+    align-items: center;
+  }
+}
+
+/* Request Recipe Page Styles */
+.request-form {
+  max-width: 600px;
+  margin: 40px auto;
+  background: rgba(255, 255, 255, 0.95);
+  padding: 30px 25px;
+  border-radius: 15px;
+  box-shadow: 0 8px 25px rgba(0, 0, 0, 0.15);
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+.request-form h2 {
+  text-align: center;
+  margin-bottom: 20px;
+  color: #333;
+  font-weight: 700;
+  letter-spacing: 0.06em;
+}
+
+.request-form label {
+  display: block;
+  font-weight: 600;
+  margin-bottom: 8px;
+  color: #555;
+}
+
+.request-form input[type="text"],
+.request-form textarea {
+  width: 100%;
+  padding: 12px 15px;
+  margin-bottom: 20px;
+  border: 2px solid #ccc;
+  border-radius: 10px;
+  font-size: 1rem;
+  transition: border-color 0.3s ease;
+  resize: vertical;
+}
+
+.request-form input[type="text"]:focus,
+.request-form textarea:focus {
+  border-color: #ff6347;
+  outline: none;
+  box-shadow: 0 0 8px rgba(255, 99, 71, 0.5);
+}
+
+.request-form button {
+  width: 100%;
+  padding: 12px;
+  background-color: #ff6347;
+  border: none;
+  border-radius: 10px;
+  color: white;
+  font-size: 1.1rem;
+  font-weight: 700;
+  cursor: pointer;
+  transition: background-color 0.3s ease;
+  box-shadow: 0 5px 15px rgba(255, 99, 71, 0.4);
+}
+
+.request-form button:hover,
+.request-form button:focus {
+  background-color: #e5533d;
+  box-shadow: 0 7px 20px rgba(229, 83, 61, 0.6);
+  outline: none;
+}
+
+/* Custom Confirmation Modal Styles */
+.modal {
+  display: none; /* Hidden by default */
+  position: fixed; /* Stay in place */
+  z-index: 1000; /* Sit on top */
+  left: 0;
+  top: 0;
+  width: 100%; /* Full width */
+  height: 100%; /* Full height */
+  overflow: auto; /* Enable scroll if needed */
+  background-color: rgba(0,0,0,0.4); /* Black w/ opacity */
+  display: flex; /* Use flexbox for centering */
+  justify-content: center; /* Center horizontally */
+  align-items: center; /* Center vertically */
+  opacity: 0; /* Start hidden for animation */
+  transition: opacity 0.3s ease-out;
+}
+
+.modal.show {
+  display: flex; /* Show when 'show' class is added */
+  opacity: 1;
+}
+
+.modal-content {
+  background-color: #fefefe;
+  margin: auto; /* Auto margin for centering */
+  padding: 30px;
+  border: 1px solid #888;
+  width: 80%; /* Could be more responsive */
+  max-width: 400px; /* Max width for larger screens */
+  border-radius: 15px;
+  box-shadow: 0 10px 30px rgba(0,0,0,0.2);
+  text-align: center;
+  animation: modalOpen 0.3s ease-out;
+}
+
+@keyframes modalOpen {
+  from {opacity: 0; transform: translateY(-20px);}
+  to {opacity: 1; transform: translateY(0);}
+}
+
+.modal-content p {
+  margin-bottom: 25px;
+  font-size: 1.1rem;
+  color: #333;
+}
+
+.modal-buttons button {
+  background-color: #ff6347;
+  color: white;
+  padding: 10px 20px;
+  border: none;
+  border-radius: 8px;
+  cursor: pointer;
+  font-size: 1rem;
+  margin: 0 10px;
+  transition: background-color 0.3s ease, transform 0.2s ease;
+}
+
+.modal-buttons button:hover {
+  background-color: #e5533d;
+  transform: translateY(-2px);
+}
+
+.modal-buttons #confirmNo {
+  background-color: #6c757d; /* Grey for No button */
+}
+
+.modal-buttons #confirmNo:hover {
+  background-color: #5a6268;
+}

@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Recipe Details</title>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <header>
+    <h1>📄 Recipe Details</h1>
+    <nav>
+      <button id="backBtn">⬅ Back to Homepage</button>
+      <!-- Edit and Delete buttons, initially hidden, shown for admin by JS -->
+      <button id="editBtn" class="admin-btn">✏️ Edit</button>
+      <button id="deleteBtn" class="admin-btn delete-btn">🗑️ Delete</button>
+    </nav>
+  </header>
+
+  <main class="recipe-details card animate">
+    <!-- Recipe details will be filled by JS -->
+  </main>
+
+  <!-- Custom Confirmation Modal -->
+  <div id="customConfirmModal" class="modal">
+    <div class="modal-content">
+      <p id="confirmMessage"></p>
+      <div class="modal-buttons">
+        <button id="confirmYes">Yes</button>
+        <button id="confirmNo">No</button>
+      </div>
+    </div>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>

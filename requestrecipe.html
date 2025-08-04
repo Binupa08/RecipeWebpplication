@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Request a Recipe</title>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body class="login-signup-page">
+  <header>
+    <h1>📬 Request a Recipe</h1>
+    <nav>
+      <a href="frontend.html">Home</a>
+    </nav>
+  </header>
+
+  <main>
+    <form class="request-form" id="requestForm">
+      <h2>Request a Recipe</h2>
+
+      <label for="recipeName">Recipe Name</label>
+      <input type="text" id="recipeName" required />
+
+      <label for="details">Details</label>
+      <textarea id="details" required></textarea>
+
+      <button type="submit">Send Request</button>
+    </form>
+  </main>
+
+  <script src="script.js"></script>
+</body>
+</html>
